@@ -1,4 +1,4 @@
-# Context
+# General Idea
 The web app is targeting the ministers and should give an overview of production of the Gula Apong, who produces it, for what amount, where, and at what price.
 
 # Possible Features for Web App
